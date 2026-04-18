@@ -25,3 +25,17 @@ pnpm workspace monorepo using TypeScript. Each package manages its own dependenc
 - `pnpm --filter @workspace/api-server run dev` — run API server locally
 
 See the `pnpm-workspace` skill for workspace structure, TypeScript setup, and package details.
+
+## Artifacts
+
+### SympCheck (`artifacts/sympcheck`)
+- **Type**: Expo mobile app
+- **Preview path**: `/`
+- **Description**: A multi-screen pediatric symptom checker with 4 screens (Welcome, Dashboard, Chat, Verdict)
+- **Features**:
+  - 5 symptom categories: Fever, Cough & Cold, Vomiting/Diarrhea, Pain, Other
+  - 2 guided follow-up questions per symptom with tap-friendly options
+  - Smart triage logic: GREEN (home care) / YELLOW (see doctor) / RED (ER now)
+  - Infant age detection for stricter fever triage
+  - All state in React Context (AppContext), no backend needed
+  - Colors: teal primary (#1A9E8F), warm off-white background

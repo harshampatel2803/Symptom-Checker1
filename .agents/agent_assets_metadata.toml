@@ -1,0 +1,8 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "Z8RDNLZwvr0RHycI4xbS8"
+uri = "file://artifacts/sympcheck/assets/images/icon.png"
+type = "image"
+title = "sympcheck app icon"

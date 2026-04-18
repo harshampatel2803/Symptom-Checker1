@@ -1,0 +1,27 @@
+kind = "mobile"
+previewPath = "/"
+title = "SympCheck"
+version = "1.0.0"
+id = "artifacts/sympcheck"
+router = "expo-domain"
+
+[[integratedSkills]]
+name = "expo"
+version = "1.0.0"
+
+[[services]]
+ensurePreviewReachable = "/status"
+name = "expo"
+paths = [ "/" ]
+localPort = 20700
+
+[services.development]
+run = "pnpm --filter @workspace/sympcheck run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/sympcheck", "run", "build" ]
+run = [ "pnpm", "--filter", "@workspace/sympcheck", "run", "serve" ]
+
+[services.env]
+PORT = "20700"
+BASE_PATH = "/"

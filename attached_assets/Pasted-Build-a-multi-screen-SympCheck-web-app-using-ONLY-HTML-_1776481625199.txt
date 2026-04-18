@@ -1,0 +1,93 @@
+Build a multi-screen SympCheck web app using ONLY HTML, CSS, and JavaScript (no frameworks, no backend).
+
+The app must simulate multiple pages using JavaScript (show/hide sections), not separate files.
+
+USER JOURNEY:
+
+1. SCREEN 1 — Welcome / Login
+- Simple screen with:
+  - App name: SympCheck
+  - Tagline: Calm guidance — not a diagnosis
+  - Button: "Start"
+- On click → go to dashboard
+
+2. SCREEN 2 — Dashboard
+- Title: "What is your child experiencing?"
+- Show clickable symptom cards:
+  - Fever
+  - Cough & Cold
+  - Vomiting / Diarrhea
+  - Pain
+  - Other
+
+- When user clicks a symptom → go to chat screen
+- Store selected symptom
+
+3. SCREEN 3 — Guided Chat (NOT open chat)
+- Show:
+  - Selected symptom at top
+
+- Ask exactly 2 follow-up questions dynamically based on symptom:
+
+Example:
+If Fever:
+  1) What is the temperature?
+  2) Any other symptoms like rash, vomiting, or weakness?
+
+If Cough:
+  1) How long has the cough lasted?
+  2) Any breathing difficulty or fever?
+
+If Diarrhea:
+  1) How frequent are loose motions?
+  2) Any signs of dehydration or vomiting?
+
+- Use buttons or input fields (not free chat only)
+- After user answers → go to verdict screen
+
+4. SCREEN 4 — Verdict Screen
+- Show big colored card:
+
+GREEN → Home care tonight (green background)
+YELLOW → See a doctor tomorrow (yellow background)
+RED → Go to ER now (red background)
+
+- Show:
+  - 2 bullet points: what to do
+  - 2 bullet points: what to watch for
+  - Short calm message (skip if RED)
+
+- Button: "Start Over" → resets app
+
+LOGIC REQUIREMENTS:
+
+- Use keyword + answer-based logic
+- RED if:
+  - Breathing difficulty
+  - Seizure
+  - Unconscious
+  - Infant with fever
+
+- YELLOW if:
+  - High fever
+  - Rash (dengue risk)
+  - Vomiting
+  - Diarrhea (dehydration)
+  - Persistent cough
+  - Ear pain
+
+- Otherwise GREEN
+
+AGE LOGIC:
+- If user mentions infant/baby/months → stricter (fever = RED)
+
+UI REQUIREMENTS:
+- Mobile-first (max-width 480px)
+- Smooth transitions between screens
+- Clean card-based design
+- Large tap-friendly buttons
+
+IMPORTANT:
+- Everything must be in ONE HTML file
+- Use JavaScript to switch screens (no page reload)
+- No APIs, no backend
